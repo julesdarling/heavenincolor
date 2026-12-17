@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T20:12:47.498143Z",
+  "generatedAt": "2026-12-17T21:15:18.574069Z",
   "retention": {
     "capBytes": 943718400,
-    "retainedBytes": 18291502,
-    "derivativeBytes": 16689104,
-    "spriteBytes": 1602398,
-    "retainedCount": 11112,
-    "sourceCount": 11339,
+    "retainedBytes": 18295194,
+    "derivativeBytes": 16692483,
+    "spriteBytes": 1602711,
+    "retainedCount": 11114,
+    "sourceCount": 11341,
     "prunedCount": 0,
     "oldestCapturedAt": "2026-04-25T03:40:27Z",
-    "newestCapturedAt": "2026-12-17T20:11:34Z",
+    "newestCapturedAt": "2026-12-17T21:14:06Z",
     "excludedBeforeCount": 227,
     "minCapturedAt": "2026-04-25T03:11:00Z"
   },
@@ -228552,6 +228552,52 @@
         "key": "2026-W51",
         "index": 177
       }
+    },
+    {
+      "id": "20261217T204250Z",
+      "capturedAt": "2026-12-17T20:42:50Z",
+      "imageUrl": "images/2026/12/20261217T204250Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261217T204250Z.jpg",
+      "averageHex": "#b6c4d4",
+      "cropAverageHex": "#adbccd",
+      "cropPalette": [
+        "#9fb1c5",
+        "#a9bbca",
+        "#bac6d4",
+        "#c7d1dc",
+        "#d3dbe5"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 994,
+      "thumbBytes": 686,
+      "sprite": {
+        "key": "2026-W51",
+        "index": 178
+      }
+    },
+    {
+      "id": "20261217T211406Z",
+      "capturedAt": "2026-12-17T21:14:06Z",
+      "imageUrl": "images/2026/12/20261217T211406Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261217T211406Z.jpg",
+      "averageHex": "#b6c4d4",
+      "cropAverageHex": "#adbccd",
+      "cropPalette": [
+        "#a0b1c5",
+        "#aabbcc",
+        "#bac6d4",
+        "#c5cfdb",
+        "#ced7e1"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 1006,
+      "thumbBytes": 693,
+      "sprite": {
+        "key": "2026-W51",
+        "index": 179
+      }
     }
   ],
   "sprites": {
@@ -228940,8 +228986,8 @@
         "rows": 12,
         "width": 1024,
         "height": 768,
-        "count": 178,
-        "bytes": 17558
+        "count": 180,
+        "bytes": 17871
       }
     ]
   }
