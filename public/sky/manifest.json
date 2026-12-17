@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T14:29:52.113314Z",
+  "generatedAt": "2026-12-17T15:01:05.790673Z",
   "retention": {
     "capBytes": 943718400,
-    "retainedBytes": 18270631,
-    "derivativeBytes": 16670547,
-    "spriteBytes": 1600084,
-    "retainedCount": 11101,
-    "sourceCount": 11328,
+    "retainedBytes": 18272397,
+    "derivativeBytes": 16672138,
+    "spriteBytes": 1600259,
+    "retainedCount": 11102,
+    "sourceCount": 11329,
     "prunedCount": 0,
     "oldestCapturedAt": "2026-04-25T03:40:27Z",
-    "newestCapturedAt": "2026-12-17T14:28:37Z",
+    "newestCapturedAt": "2026-12-17T14:59:55Z",
     "excludedBeforeCount": 227,
     "minCapturedAt": "2026-04-25T03:11:00Z"
   },
@@ -228309,6 +228309,27 @@
         "key": "2026-W51",
         "index": 166
       }
+    },
+    {
+      "id": "20261217T145955Z",
+      "capturedAt": "2026-12-17T14:59:55Z",
+      "imageUrl": "images/2026/12/20261217T145955Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261217T145955Z.jpg",
+      "averageHex": "#767787",
+      "cropAverageHex": "#706f7e",
+      "cropPalette": [
+        "#6b6674",
+        "#6d7081",
+        "#75798a"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 926,
+      "thumbBytes": 665,
+      "sprite": {
+        "key": "2026-W51",
+        "index": 167
+      }
     }
   ],
   "sprites": {
@@ -228697,8 +228718,8 @@
         "rows": 11,
         "width": 1024,
         "height": 704,
-        "count": 167,
-        "bytes": 15244
+        "count": 168,
+        "bytes": 15419
       }
     ]
   }
