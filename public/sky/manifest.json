@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T08:59:14.193901Z",
+  "generatedAt": "2026-12-22T10:01:43.188371Z",
   "retention": {
     "capBytes": 943718400,
-    "retainedBytes": 18626983,
-    "derivativeBytes": 16996364,
-    "spriteBytes": 1630619,
-    "retainedCount": 11321,
-    "sourceCount": 11548,
+    "retainedBytes": 18629702,
+    "derivativeBytes": 16998658,
+    "spriteBytes": 1631044,
+    "retainedCount": 11323,
+    "sourceCount": 11550,
     "prunedCount": 0,
     "oldestCapturedAt": "2026-04-25T03:40:27Z",
-    "newestCapturedAt": "2026-12-22T08:58:01Z",
+    "newestCapturedAt": "2026-12-22T10:00:31Z",
     "excludedBeforeCount": 227,
     "minCapturedAt": "2026-04-25T03:11:00Z"
   },
@@ -232844,6 +232844,44 @@
         "key": "2026-W52",
         "index": 63
       }
+    },
+    {
+      "id": "20261222T092917Z",
+      "capturedAt": "2026-12-22T09:29:17Z",
+      "imageUrl": "images/2026/12/20261222T092917Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261222T092917Z.jpg",
+      "averageHex": "#040302",
+      "cropAverageHex": "#030301",
+      "cropPalette": [
+        "#020200"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 605,
+      "thumbBytes": 552,
+      "sprite": {
+        "key": "2026-W52",
+        "index": 64
+      }
+    },
+    {
+      "id": "20261222T100031Z",
+      "capturedAt": "2026-12-22T10:00:31Z",
+      "imageUrl": "images/2026/12/20261222T100031Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261222T100031Z.jpg",
+      "averageHex": "#040201",
+      "cropAverageHex": "#030200",
+      "cropPalette": [
+        "#020200"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 592,
+      "thumbBytes": 545,
+      "sprite": {
+        "key": "2026-W52",
+        "index": 65
+      }
     }
   ],
   "sprites": {
@@ -233240,11 +233278,11 @@
         "url": "sprites/2026/2026-W52.jpg",
         "tileSize": 64,
         "columns": 16,
-        "rows": 4,
+        "rows": 5,
         "width": 1024,
-        "height": 256,
-        "count": 64,
-        "bytes": 11040
+        "height": 320,
+        "count": 66,
+        "bytes": 11465
       }
     ]
   }
