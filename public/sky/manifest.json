@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T22:26:59.103934Z",
+  "generatedAt": "2026-12-29T23:28:23.549301Z",
   "retention": {
     "capBytes": 943718400,
-    "retainedBytes": 19184569,
-    "derivativeBytes": 17506989,
-    "spriteBytes": 1677580,
-    "retainedCount": 11669,
-    "sourceCount": 11896,
+    "retainedBytes": 19188000,
+    "derivativeBytes": 17510144,
+    "spriteBytes": 1677856,
+    "retainedCount": 11671,
+    "sourceCount": 11898,
     "prunedCount": 0,
     "oldestCapturedAt": "2026-04-25T03:40:27Z",
-    "newestCapturedAt": "2026-12-29T22:25:41Z",
+    "newestCapturedAt": "2026-12-29T23:27:07Z",
     "excludedBeforeCount": 227,
     "minCapturedAt": "2026-04-25T03:11:00Z"
   },
@@ -239906,6 +239906,47 @@
         "key": "2026-W53",
         "index": 88
       }
+    },
+    {
+      "id": "20261229T225703Z",
+      "capturedAt": "2026-12-29T22:57:03Z",
+      "imageUrl": "images/2026/12/20261229T225703Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261229T225703Z.jpg",
+      "averageHex": "#bec1bd",
+      "cropAverageHex": "#bfc1bd",
+      "cropPalette": [
+        "#b7b9b5",
+        "#c0c2bd",
+        "#cbccc8"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 946,
+      "thumbBytes": 672,
+      "sprite": {
+        "key": "2026-W53",
+        "index": 89
+      }
+    },
+    {
+      "id": "20261229T232707Z",
+      "capturedAt": "2026-12-29T23:27:07Z",
+      "imageUrl": "images/2026/12/20261229T232707Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261229T232707Z.jpg",
+      "averageHex": "#c4c7c3",
+      "cropAverageHex": "#c4c5c2",
+      "cropPalette": [
+        "#bfc0bc",
+        "#c8cac6"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 891,
+      "thumbBytes": 646,
+      "sprite": {
+        "key": "2026-W53",
+        "index": 90
+      }
     }
   ],
   "sprites": {
@@ -240316,8 +240357,8 @@
         "rows": 6,
         "width": 1024,
         "height": 384,
-        "count": 89,
-        "bytes": 9418
+        "count": 91,
+        "bytes": 9694
       }
     ]
   }
