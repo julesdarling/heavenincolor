@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:31:27.880450Z",
+  "generatedAt": "2026-12-30T13:32:49.699700Z",
   "retention": {
     "capBytes": 943718400,
-    "retainedBytes": 19221673,
-    "derivativeBytes": 17541859,
-    "spriteBytes": 1679814,
-    "retainedCount": 11696,
-    "sourceCount": 11923,
+    "retainedBytes": 19224234,
+    "derivativeBytes": 17544350,
+    "spriteBytes": 1679884,
+    "retainedCount": 11698,
+    "sourceCount": 11925,
     "prunedCount": 0,
     "oldestCapturedAt": "2026-04-25T03:40:27Z",
-    "newestCapturedAt": "2026-12-30T12:30:11Z",
+    "newestCapturedAt": "2026-12-30T13:31:36Z",
     "excludedBeforeCount": 227,
     "minCapturedAt": "2026-04-25T03:11:00Z"
   },
@@ -240439,6 +240439,45 @@
         "key": "2026-W53",
         "index": 115
       }
+    },
+    {
+      "id": "20261230T130131Z",
+      "capturedAt": "2026-12-30T13:01:31Z",
+      "imageUrl": "images/2026/12/20261230T130131Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261230T130131Z.jpg",
+      "averageHex": "#090605",
+      "cropAverageHex": "#080603",
+      "cropPalette": [
+        "#030200",
+        "#0f0b07"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 713,
+      "thumbBytes": 589,
+      "sprite": {
+        "key": "2026-W53",
+        "index": 116
+      }
+    },
+    {
+      "id": "20261230T133136Z",
+      "capturedAt": "2026-12-30T13:31:36Z",
+      "imageUrl": "images/2026/12/20261230T133136Z.jpg",
+      "thumbUrl": "thumbs/2026/12/20261230T133136Z.jpg",
+      "averageHex": "#040302",
+      "cropAverageHex": "#030200",
+      "cropPalette": [
+        "#020100"
+      ],
+      "width": 128,
+      "height": 72,
+      "bytes": 630,
+      "thumbBytes": 559,
+      "sprite": {
+        "key": "2026-W53",
+        "index": 117
+      }
     }
   ],
   "sprites": {
@@ -240849,8 +240888,8 @@
         "rows": 8,
         "width": 1024,
         "height": 512,
-        "count": 116,
-        "bytes": 11652
+        "count": 118,
+        "bytes": 11722
       }
     ]
   }
